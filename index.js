@@ -1,6 +1,4 @@
 function add(a, b) {
-  const unusedVariable = 10;
-  
  if (typeof a !== 'number' || typeof b !== 'number') {
    throw new TypeError('Both arguments must be numbers');
  }
